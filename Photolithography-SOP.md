@@ -7,3 +7,9 @@ SOP goes here...
 ## Exposure
 
 ## Post Exposure Bake
+
+## Development
+
+## Hard Bake
+
+## Strip
